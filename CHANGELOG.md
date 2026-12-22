@@ -1,5 +1,14 @@
 # Quietwire changelog
 
+## 1.1.0
+- **Choose which machines keep which folders**: tray > Folders... shows every folder and every machine; tick or untick, read what will happen, save. Unticked machines move their copy to the Quietwire trash (30 days) only after checking another machine has every file.
+- **Recent files**: the tray menu lists the newest files; click to open, or show them in Explorer/Finder. A full Recent page too.
+- **Safety nets**: pause one folder on one machine; large deletions are held for you to confirm; "Find empty leftover folders".
+- **Moves**: moving a folder renames it on the other machines (no re-download), and no empty folder is left behind.
+- Send a whole folder to another dock, choose where dropped files go, and a tray line that says "Everything is up to date" or what is waiting.
+- Silent install (`/VERYSILENT /NOLAUNCH`) finishes; version shows in the exe's properties.
+- Free update for 1.0 owners. 1.0 and 1.1 machines keep syncing together.
+
 ## 1.0.0
 - First full release: code-signed Windows and macOS builds, signed in-app updates (new feed v1/latest.json), licensing with a 7-day trial, sturdier sync (retries, stall watchdog, offline deletes, folder deletes), no log upload to Tailscale. Linux is not part of 1.0.0.
 
